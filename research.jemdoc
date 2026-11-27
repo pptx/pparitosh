@@ -69,7 +69,7 @@ model learning and probabilistic estimation.
 ==== *Key ideas and results:*
 - A *distributed evidence lower bound (ELBO)* formulation enabling collaborative posterior approximation.
 - *Approximate Gaussian posterior updates* for non-conjugate likelihoods, leading to tractable distributed supervised-learning rules.
-- *Normalizing-flow based context-change detection*, enabling adaptation to changing environments (ongoing).
+- *Normalizing-flow based context-change detection*, enabling adaptation to changing environments.
 
 ==== *Application example:*
 - Real-time occupancy prediction using *LiDAR-equipped TurtleBots* in a partitioned hall.
@@ -77,6 +77,9 @@ model learning and probabilistic estimation.
 
 ==== *Relevant Publications:*
 
+. Normalizing Flow for Two-Sample Hypothesis Testing: Improved Uncertainty Representation but Not Necessarily More Power \n
+  *Parth Paritosh*, James Z. Hare and Lance Kaplan \n
+  2026 International Conference on Information Fusion (ICIF) \[[https://doi-org.usarl.idm.oclc.org/10.23919/FUSION67272.2026.11726395 DOI]\]
 . Distributed Variational Inference for Online Supervised Learning \n
   *Parth Paritosh*, Nikolay Atanasov and Sonia Martinez \n 
   IEEE Transactions on Control of Network Systems, 2025 \[[./Documents/Papers/PP-NA-SM-25-DistVarInf.pdf PDF]\] \[[https://arxiv.org/pdf/2309.02606.pdf arXiv]\] \[[https://github.com/pptx/distributed-mapping Code]\] \[[https://ieeexplore.ieee.org/document/10892067 Xplore]\] \[[https://doi.org/10.1109/TCNS.2025.3543665 DOI]\] \n 
